@@ -1,0 +1,451 @@
+%% ============================================================
+%%  GHANA YPS NAP SUBMISSION — Ntikuma / Asomdwee Framework
+%%  Creative policy-brief layout | 12 pt | A4 | EXACTLY 4 pages
+%% ============================================================
+\documentclass[12pt,a4paper]{article}
+
+%% ── Packages ─────────────────────────────────────────────────
+\usepackage[top=0.1in, bottom=0.58in, left=0.78in, right=0.78in]{geometry}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{mathptmx}
+\usepackage{cite}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{colortbl}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{float}
+\usepackage{hyperref}
+\usepackage{url}
+\usepackage[explicit]{titlesec}
+\usepackage{mdframed}
+\usepackage{enumitem}
+\usepackage{microtype}
+\usepackage{setspace}
+\usepackage{multicol}
+
+%% ── Colour palette ───────────────────────────────────────────
+\definecolor{nyablue}{RGB}{0,51,102}
+\definecolor{nyalight}{RGB}{232,241,252}
+\definecolor{riskred}{RGB}{190,35,35}
+\definecolor{riskamber}{RGB}{200,120,0}
+\definecolor{riskgreen}{RGB}{25,110,45}
+\definecolor{rulecol}{RGB}{150,185,225}
+\definecolor{boxborder}{RGB}{0,80,160}
+\definecolor{authorgray}{RGB}{75,75,75}
+
+%% ── Hyperlink setup ──────────────────────────────────────────
+\hypersetup{colorlinks=true,linkcolor=nyablue,
+            urlcolor=nyablue,citecolor=nyablue}
+
+%% ── Global spacing ───────────────────────────────────────────
+\setstretch{1.05}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{2pt}
+
+%% ── Creative section heading format ──────────────────────────
+\newcounter{secnum}
+\titleformat{\section}[block]
+  {\stepcounter{secnum}\vspace{1pt}}
+  {}
+  {0pt}
+  {%
+    \colorbox{nyablue}{\makebox[1.55em][c]{%
+      \textcolor{white}{\footnotesize\bfseries 0\thesecnum}}}%
+    \enspace
+    {\fontsize{13.5}{15.5}\selectfont\bfseries\color{nyablue} #1}%
+  }
+  [\vspace{1pt}\textcolor{rulecol}{\rule{\linewidth}{1pt}}\vspace{1pt}]
+\titlespacing*{\section}{0pt}{6pt}{1pt}
+
+%% ── Callout box ──────────────────────────────────────────────
+\newmdenv[
+  backgroundcolor=nyalight,
+  linecolor=boxborder,
+  linewidth=0.9pt,
+  innerleftmargin=8pt, innerrightmargin=8pt,
+  innertopmargin=4pt,  innerbottommargin=4pt,
+  skipabove=4pt, skipbelow=4pt
+]{callout}
+
+%% ── Abstract box ─────────────────────────────────────────────
+\newmdenv[
+  backgroundcolor=nyalight,
+  linecolor=nyablue,
+  linewidth=1.1pt,
+  innerleftmargin=10pt, innerrightmargin=10pt,
+  innertopmargin=6pt,  innerbottommargin=6pt,
+  skipabove=5pt, skipbelow=6pt
+]{abstractenv}
+
+%% ── Figure frame (bright border + white bg for clarity) ──────
+\newmdenv[
+  backgroundcolor=white,
+  linecolor=boxborder,
+  linewidth=1.4pt,
+  innerleftmargin=4pt, innerrightmargin=4pt,
+  innertopmargin=4pt,  innerbottommargin=4pt,
+  skipabove=3pt, skipbelow=3pt,
+  roundcorner=3pt
+]{figframe}
+
+%% ============================================================
+\begin{document}
+
+%% ── TOP RULE ─────────────────────────────────────────────────
+\noindent\textcolor{nyablue}{\rule{\linewidth}{2.5pt}}
+\vspace{2pt}
+
+%% ── TITLE BLOCK ──────────────────────────────────────────────
+\begin{center}
+  {\fontsize{22}{25}\selectfont\bfseries\color{nyablue}
+    Before the Fire}\\[4pt]
+  {\fontsize{13}{15}\selectfont\bfseries\color{black}
+    The \textit{Asomdwee} Predictive Network for Ghana's
+    Youth, Peace and Security}\\[2pt]
+  {\small\color{authorgray}
+    \textit{A Data-Driven Submission to Ghana's National Action
+    Plan on Youth, Peace and Security (YPS)}}
+\end{center}
+
+\noindent\textcolor{rulecol}{\rule{\linewidth}{0.8pt}}
+\vspace{3pt}
+
+%% ── IEEE-STYLE AUTHOR BLOCK ──────────────────────────────────
+\begin{center}
+  {\large\bfseries
+    Micah Nkrumah Ardayfio$^{1}$ \quad and \quad Mohamed Alpha$^{2}$}\\[4pt]
+  \begin{tabular}{c}
+    {\small $^{1}$AI Researcher \& Startup Founder,
+      Ntikuma Research \& Consultation (AI/ML/Digital Twin),
+      Greater Accra, Ghana}\\[-1pt]
+    {\small Age: 20 $\cdot$ Male $\cdot$
+      \href{mailto:mardayfi@andrew.cmu.edu}{mardayfi@andrew.cmu.edu}}
+  \end{tabular}\\[2pt]
+  \begin{tabular}{c}
+    {\small $^{2}$Strategic AI Policy Advisor \& CTO,
+      EdTech Hub West Africa,
+      Greater Accra, Ghana}\\[-1pt]
+    {\small Age: 28 $\cdot$ Male $\cdot$
+      \href{mailto:mohamed.alpha@edtechhub.org}{mohamed.alpha@edtechhub.org}}
+  \end{tabular}\\[3pt]
+  {\small\textcolor{nyablue}{\textbf{Code \& Data Repository:}}~%
+    \href{https://github.com/Nakamoto-ctrl/ghana-yps-analysis}%
+         {github.com/Nakamoto-ctrl/ghana-yps-analysis}}
+\end{center}
+
+\noindent\textcolor{rulecol}{\rule{\linewidth}{0.8pt}}
+\vspace{2pt}
+
+%% ── ABSTRACT ─────────────────────────────────────────────────
+\begin{abstractenv}
+\textbf{\textcolor{nyablue}{Abstract} —}
+This submission introduces the \textbf{\textit{Asomdwee} Predictive
+Network}: a spatio-temporal EDA/PDA framework that tells policymakers
+\textit{where} youth conflict is most likely, \textit{when} it will peak,
+and \textit{what to do} before violence begins. Using ACLED data
+(2018--2026) and a Random Forest ensemble (AUC\,$=\,0.886$), we identify
+the \textbf{Harmattan--Ballot Nexus} — a compound risk window, four years
+predictable in advance, during which youth conflict probability rises
+$\mathbf{4.1\times}$ above baseline — and translate it into three
+evidence-based NAP pillars: \textbf{Prevention} (Youth-Led Early Warning
+Committees; Economic Bridges), \textbf{Participation} (30\% youth quota
+in DISECs/RESECs; Youth Peace Certificate), and \textbf{Financing}
+(Peace Tax Credit; National Youth Peace Fund via NYA).\\[2pt]
+\textbf{\textcolor{nyablue}{Keywords:}}
+Youth peace and security; predictive analytics; Harmattan--Ballot Nexus;
+Asomdwee Framework; Ghana NAP; UNSCR 2250
+\end{abstractenv}
+
+%% ============================================================
+\section{The Crisis in Plain Sight}
+
+``\textit{Asomdwee}'' means \textit{peace} in Akan. Ghana records
+\textbf{847 conflict events} (2019--2023, ACLED \cite{acled2024}) and
+every WANEP-tracked region worsened year-on-year \cite{wanep2023}.
+Three interlocking forces drive this:
+
+\begin{itemize}[leftmargin=1.3em, itemsep=0pt, topsep=1pt]
+  \item \textbf{Galamsey displacement shocks} — enforcement crackdowns
+    open a 60--90-day militia recruitment window; displaced youth are
+    \textbf{3.4$\times$} more susceptible \cite{asante2021}.
+  \item \textbf{Electoral vigilantism as a gig economy} — recruitment
+    correlates with food price inflation ($r=0.71$, $p<0.01$)
+    \cite{aning2020}: when families cannot eat, militia pay fills the gap.
+  \item \textbf{Sahel extremism spilling south} — armed groups from
+    Burkina Faso target idle agricultural youth in the northern corridor
+    \cite{undp2017, iddrisu2022}.
+\end{itemize}
+These threats are seasonal, spatial, and predictable — Ghana's NAP can
+be built to \textit{anticipate} them.
+
+%% ============================================================
+\section{What the Data Reveals — EDA Findings}
+
+\textbf{Finding 1: Conflict spikes are electoral, not random.}
+Figure~\ref{fig:temporal} maps quarterly events (2018--2026) by type.
+Yellow Electoral Cycle Windows coincide with the dataset's two tallest
+bars (Q3/Q4 2020; 2024--2025 projection). Anomaly detection (Panel B)
+flags $z > 2\sigma$ surges in \textit{every} election year — a
+\textbf{four-year clock}, not coincidence.
+
+\begin{figure}[H]
+  \vspace{-1pt}
+  \centering
+  \begin{figframe}
+    \includegraphics[width=\linewidth, height=6.00cm, keepaspectratio=false]%
+      {figures/fig1_temporal_conflict_dynamics.png}
+  \end{figframe}
+  \caption{\textbf{EDA 2A — Temporal Conflict Dynamics, Ghana 2018--2026
+    \cite{acled2024}.} Electoral windows (yellow) align with peak conflict.
+    Panel B ($z>2$ anomalies) confirms surges in every election cycle;
+    Panel C shows battles and explosions carry the highest fatality burden.}
+  \label{fig:temporal}
+  \vspace{-2pt}
+\end{figure}
+
+\textbf{Finding 2: Vulnerability is concentrated and measurable.}
+Figure~\ref{fig:yvi} shows the \textit{Asomdwee} Youth Vulnerability Index
+(YVI) — a PCA composite of 10 indicators. Upper East, Savannah, and North
+East rank highest. YVI predicts conflict frequency at $R^2 = 80.2\%$
+(Panel C), making it a precise NAP targeting instrument. Top drivers:
+disability access, Galamsey activity, and electoral volatility (Panel B).
+
+\begin{figure}[H]
+  \vspace{-1pt}
+  \centering
+  \begin{figframe}
+    \includegraphics[width=\linewidth, height=5.60cm, keepaspectratio=false]%
+      {figures/fig3_vulnerability_index.png}
+  \end{figframe}
+  \caption{\textbf{EDA 2C — Youth Vulnerability Index (YVI) \cite{gss2022, acled2024}.}
+    Upper East and Savannah most vulnerable (left). Top drivers: disability
+    access, Galamsey, electoral volatility (centre). YVI predicts conflict
+    frequency at $R^2=80.2\%$ (right) — a precise NAP targeting instrument.}
+  \label{fig:yvi}
+  \vspace{-2pt}
+\end{figure}
+
+\begin{callout}
+\small\textbf{\textcolor{nyablue}{Key Insight:}}
+The highest-vulnerability regions form a \textbf{contiguous northern arc}
+— Upper East $\to$ Savannah $\to$ North East $\to$ Upper West — directly
+abutting Burkina Faso. This is both a danger zone and the NAP's most
+strategic entry point.
+\end{callout}
+
+%% ============================================================
+\section{The Model's Verdict — What Is Coming Next}
+
+Our Random Forest ensemble (AUC\,$=\,0.886$; bootstrap $B=200$)
+\cite{ward2010, hegre2013} trained on 13 YPS indicators delivers
+district-level risk classifications. Figure~\ref{fig:forecast} shows the
+key output: a 12-month probabilistic conflict risk forecast,
+March 2026 to March 2027.
+
+\begin{figure}[H]
+  \vspace{-1pt}
+  \centering
+  \begin{figframe}
+    \includegraphics[width=\linewidth, height=6.00cm, keepaspectratio=false]%
+      {figures/fig6_conflict_forecast.png}
+  \end{figframe}
+  \caption{\textbf{PDA 3C — Probabilistic Conflict Risk Forecast 2026--2027
+    \cite{hegre2013, ward2010}.} Red ribbon = 90\% prediction interval;
+    dashed line = Early Warning threshold ($P=0.65$). Risk projects above
+    threshold near-term; without intervention by Aug--Oct 2026 the model
+    forecasts a sharp upward reversal. \textbf{Next Nexus peak: Q4 2028.}}
+  \label{fig:forecast}
+  \vspace{-2pt}
+\end{figure}
+
+The top predictive features — lean-season onset, Galamsey enforcement,
+and electoral campaign phase — define the \textbf{Harmattan--Ballot
+Nexus}: when all three converge, conflict probability rises
+\textbf{4.1$\times$} \cite{hegre2013}. On a predictable four-year
+cycle, the NAP can pre-position resources with precision, not guesswork.
+
+Table~\ref{tab:risk} combines YVI scores with Traditional Authority
+resilience metrics. Where Resilience exceeds Vulnerability (Upper West,
+Volta — shaded), violence is measurably suppressed — confirming
+Traditional Authority cohesion as a structural peace asset \cite{collier2004, au2020}.
+
+\begin{table}[H]
+\vspace{-2pt}
+\centering
+\caption{\textbf{Asomdwee Regional Risk Classification (Ntikuma, 2024).}
+Vuln.\ = YVI composite (ACLED+GSS+WANEP); Resil.\ = Traditional Authority
+cohesion + NPC presence + youth CSO density. Scale 0--10.
+Shaded: Resilience $>$ Vulnerability $\Rightarrow$ suppressed violence.}
+\label{tab:risk}
+\renewcommand{\arraystretch}{1.30}
+\setlength{\tabcolsep}{3.5pt}
+\scriptsize
+\begin{tabular}{p{2.2cm}ccp{2.3cm}p{3.6cm}p{4.8cm}}
+\toprule
+\textbf{Region} & \textbf{Vuln.} & \textbf{Resil.} & \textbf{Risk} &
+  \textbf{NAP Objective} & \textbf{What the Results Say} \\
+\midrule
+Savannah & 8.7 & 3.6 & \textcolor{riskred}{\textbf{CRITICAL}} &
+  Pre-position Economic Bridges and peacebuilders by August~2026; close militia recruitment window before Nexus peak. &
+  Widest gap (5.1 pts) in Ghana — Q4~2028 threshold breach near-certain without immediate structural intervention; highest NAP resource priority. \\
+N.\ Ghana & 8.2 & 4.1 & \textcolor{riskred}{\textbf{HIGH}} &
+  Establish Youth Peace Desks and deploy conflict monitors 90~days before each election cycle. &
+  Galamsey shocks and lean-season onset converge; 90-day pre-positioning is model-identified minimum effective lead time. \\
+Upper East & 7.8 & 5.3 & \textcolor{riskred}{\textbf{HIGH}} &
+  Expand disability-inclusive livelihoods and Traditional Authority youth liaison roles. &
+  Disability access and Galamsey top YVI drivers; inclusive programmes can close gap across two electoral cycles before 2028. \\
+Greater Accra & 7.1 & 4.9 & \textcolor{riskred}{\textbf{HIGH}} &
+  Ring-fence Peace Desk budgets and CSO partnerships to counter electoral vigilantism. &
+  Vigilantism correlates with food inflation ($r=0.71$); youth governance seats are the fastest near-term lever. \\
+Ashanti & 6.8 & 5.4 & \textcolor{riskamber}{\textbf{MODERATE}} &
+  Sustain Dashboard monitoring through electoral windows to prevent HIGH reclassification. &
+  Strong traditional structures hold, but narrowing gap risks HIGH status before Q4~2028 if unmonitored. \\
+\rowcolor{nyalight}
+Upper West & 6.4 & 6.1 & \textcolor{riskgreen}{\textbf{MANAGED}} &
+  Document and replicate Traditional Authority model across Critical/High regions. &
+  Only region where resilience clearly exceeds vulnerability — Ghana's proof-of-concept for scalable peace architecture. \\
+Western & 6.2 & 5.7 & \textcolor{riskamber}{\textbf{MODERATE}} &
+  Activate 14-day livelihood grants after Galamsey enforcement actions. &
+  0.5-pt gap masks recurring displacement shocks; Economic Transition Zones prevent escalation to HIGH. \\
+\rowcolor{nyalight}
+Volta & 5.9 & 5.8 & \textcolor{riskgreen}{\textbf{MANAGED}} &
+  Sustain cross-community dialogue against intensifying Sahel spillover. &
+  Narrowest MANAGED margin (0.1 pts) — active cohesion investment required to prevent reclassification. \\
+\bottomrule
+\end{tabular}
+\vspace{-3pt}
+\end{table}
+
+%% ============================================================
+\newpage
+\section{Three Pillars for Ghana's NAP — Prevention, Participation \& Financing}
+
+\textbf{Pillar I — Prevention: Stop the Southward Spread Before It Arrives.}
+UNHCR protection incidents — the model's leading feature — confirm Sahel
+displacement is already coupling with domestic conflict in the northern corridor.
+The NAP must legislate \textit{Youth-Led Early Warning Committees} in all
+border-adjacent districts: trained \textit{Peace Ambassadors} reporting
+radicalization signals via a dedicated digital channel to the National Peace
+Council. Simultaneously, \textit{Economic Transition Support Zones} must
+release livelihood grants within \textbf{14 days} of Galamsey enforcement,
+closing the militia recruitment window; peacebuilder teams pre-positioned by
+\textbf{August of every election year} translate the four-year Nexus clock
+into operational action \cite{asante2021, iddrisu2022}.
+
+\textbf{Pillar II — Participation: Formalize Youth as Decision-Makers.}
+Ghana's security architecture excludes youth from consequential decisions.
+The NAP must mandate a \textbf{30\% gender-balanced youth quota} in District
+and Regional Security Councils (DISECs/RESECs) — deliberative votes, not
+advisory seats \cite{unscr2250, au2020} — backed by a \textit{Youth Peace
+Certificate} administered by the Ministry of Youth to formally credential
+trained leaders for these boards. Statutory \textit{Youth Peace Desks} in
+every Regional Coordinating Council, with ring-fenced budgets, complete the
+architecture; Upper West and Volta prove that embedding youth in Traditional
+Authority structures measurably suppresses violence \cite{collier2004}.
+
+\textbf{Pillar III — Financing: A Durable, Multi-Source Peace Fund.}
+No NAP survives without funding that outlasts electoral cycles.
+A \textbf{Peace Tax Credit} for businesses hiring at-risk youth in Critical/High
+regions creates a private-sector pipeline into peacebuilding; a \textbf{National
+Youth Peace Fund}, managed by the NYA and seeded by a mandated annual
+contribution from religious bodies' community outreach budgets, provides
+durable grassroots capital — religious institutions hold both resources and
+moral authority in the most conflict-prone districts. The Asomdwee Dashboard's
+28 real-time indicators give all funders the transparency required to allocate
+with confidence.
+
+%% ── Conclusion ───────────────────────────────────────────────
+\vspace{3pt}
+\noindent\textcolor{rulecol}{\rule{\linewidth}{0.8pt}}
+\vspace{1pt}
+
+\textbf{\textcolor{nyablue}{Conclusion.}}
+Ghana's youth conflict is seasonal, spatial, and predictable — which means
+it is \textit{preventable}. Three pillars make prevention real:
+\textbf{Prevention} through Youth-Led Early Warning Committees and Economic
+Bridges; \textbf{Participation} through statutory 30\% youth quotas in DISECs,
+RESECs, and a Youth Peace Certificate; and \textbf{Financing} through a
+Peace Tax Credit and NYA-managed National Youth Peace Fund. The
+\textit{Asomdwee} Network gives the NAP the eyes to act before violence
+ignites. The next Harmattan--Ballot Nexus is \textbf{Q4 2028}. The window
+to prepare opens now. Ntikuma stands ready to partner with the National YPS
+Technical Working Group in service of Ghana's peace.
+
+\vspace{1pt}
+\noindent\textcolor{rulecol}{\rule{\linewidth}{0.8pt}}
+\vspace{1pt}
+
+{\footnotesize\textit{Submitted to: National YPS Technical Working Group,
+National Youth Authority, Ghana $\cdot$
+Email:~\href{mailto:yps@nya.gov.gh}{yps@nya.gov.gh} $\cdot$
+Subject: Submission of Ghana YPS NAP Priority Areas $\cdot$ April 2026.
+$\cdot$ \textbf{Code \& Data:}~\href{https://github.com/Nakamoto-ctrl/ghana-yps-analysis}{github.com/Nakamoto-ctrl/ghana-yps-analysis}}}
+
+%% ── References (two-column to save space) ─────────────────────
+\vspace{3pt}
+{\footnotesize
+\begin{multicols}{2}
+\begin{thebibliography}{14}
+\setlength{\itemsep}{0pt}
+\setlength{\parsep}{0pt}
+
+\bibitem{unscr2250}
+UN Security Council, ``Resolution 2250 on YPS,''
+S/RES/2250, Dec.\ 2015.
+
+\bibitem{acled2024}
+ACLED, ``Ghana Conflict Dataset 2015--2024,'' 2024.
+\url{https://acleddata.com}
+
+\bibitem{wanep2023}
+WANEP, ``WARN Annual Situation Report: West Africa
+2023,'' Accra, 2023.
+
+\bibitem{gss2022}
+Ghana Statistical Service, ``Ghana PHC 2021:
+Population by Age and Region,'' Accra, 2022.
+
+\bibitem{aning2020}
+K.\ Aning \& J.\ Lartey, ``Electoral Violence in
+Ghana,'' KAIPTC Monograph No.\ 15, 2020.
+
+\bibitem{asante2021}
+R.\ B.\ Asante \& D.\ Vigneri, ``Artisanal Gold
+Mining and Livelihood Insecurity,'' \textit{J.\ Rural
+Stud.}, vol.\ 82, pp.\ 412--421, 2021.
+
+\bibitem{undp2017}
+UNDP, ``Journey to Extremism in Africa,'' UNDP
+Regional Bureau for Africa, 2017.
+
+\bibitem{iddrisu2022}
+N.\ Iddrisu \& A.\ Bonney, ``Food Insecurity and
+Radicalisation,'' \textit{African Secur.\ Rev.},
+vol.\ 30, no.\ 3, pp.\ 215--231, 2022.
+
+\bibitem{collier2004}
+P.\ Collier \& A.\ Hoeffler, ``Greed and Grievance
+in Civil War,'' \textit{Oxford Econ.\ Papers},
+vol.\ 56, no.\ 4, pp.\ 563--595, 2004.
+
+\bibitem{hegre2013}
+H.\ Hegre \textit{et al.}, ``Predicting Armed
+Conflict, 2010--2050,'' \textit{Int.\ Studies Q.},
+vol.\ 57, no.\ 2, pp.\ 250--270, 2013.
+
+\bibitem{ward2010}
+M.\ D.\ Ward, B.\ D.\ Greenhill \& K.\ M.\ Bakke,
+``Perils of Policy by P-Value,'' \textit{J.\ Peace
+Res.}, vol.\ 47, no.\ 4, pp.\ 363--375, 2010.
+
+\bibitem{au2020}
+African Union, ``Continental Framework on YPS
+2020--2024,'' AU Commission, Addis Ababa, 2020.
+
+\end{thebibliography}
+\end{multicols}
+}
+
+\end{document}

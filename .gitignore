@@ -10,8 +10,7 @@ venv/
 .ipynb_checkpoints/
 
 # Personal / sensitive files
-*.pdf
-*.tex
+
 
 # OS
 .DS_Store
