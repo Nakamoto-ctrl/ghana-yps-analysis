@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.env
+venv/
+.venv/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Personal / sensitive files
+*.pdf
+*.tex
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Large raw data (keep processed CSVs)
+data/acled_ghana_raw.csv
